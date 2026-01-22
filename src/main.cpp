@@ -1,5 +1,6 @@
-#include "../include/main.hpp"
-#include <spdlog/sinks/basic_file_sink.h>
-#include <spdlog/spdlog.h>
+#include "../include/matrix.hpp"
 
-int main() { return 0; }
+int main()
+{
+    return 0;
+}
