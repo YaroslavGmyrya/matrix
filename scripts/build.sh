@@ -14,5 +14,5 @@ cmake --build "$BUILD_DIR" -j$(nproc)
 
 #run tests
 cd $BUILD_DIR 
-ctest --test-dir /home/yaroslav/main/matrix/build -v
-
+#ctest --test-dir /home/yaroslav/main/matrix/build -v
+ctest -V

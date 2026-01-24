@@ -37,10 +37,13 @@ add_library(matrix SHARED
   src/matrix_lib/mul.cpp
   src/matrix_lib/sub.cpp
   src/matrix_lib/validate.cpp
+  src/matrix_lib/direct_run.cpp
+  src/matrix_lib/rank.cpp
+  src/matrix_lib/transpose.cpp
 )
 
 add_executable(main src/main.cpp)
-add_executable(tests tests/tests.cpp)
+add_executable(tests tests/add.cpp tests/sub.cpp tests/mul.cpp tests/det.cpp tests/rank.cpp tests/trans.cpp)
 
 target_link_libraries(main spdlog::spdlog matrix fmt::fmt)
 target_link_libraries(tests PRIVATE GTest::gtest_main matrix fmt::fmt)
